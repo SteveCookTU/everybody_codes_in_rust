@@ -57,7 +57,7 @@ impl Quest for Quest8 {
             .map(|s| s.parse::<usize>().unwrap())
             .collect::<Vec<_>>();
 
-        let max = (1..=256)
+        (1..=256)
             .combinations(2)
             .map(|c| {
                 let min = c[0];
@@ -74,7 +74,7 @@ impl Quest for Quest8 {
                     .count()
             })
             .max()
-            .unwrap();
-        max.to_string()
+            .unwrap()
+            .to_string()
     }
 }
