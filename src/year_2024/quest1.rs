@@ -6,6 +6,15 @@ impl Quest for Quest1 {
     fn num() -> u8 {
         1
     }
+
+    fn year() -> u16 {
+        2024
+    }
+
+    fn story() -> Option<usize> {
+        None
+    }
+
     fn part1(input: Vec<String>) -> String {
         input[0]
             .chars()

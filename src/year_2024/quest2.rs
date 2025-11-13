@@ -7,6 +7,14 @@ impl Quest for Quest2 {
         2
     }
 
+    fn year() -> u16 {
+        2024
+    }
+
+    fn story() -> Option<usize> {
+        None
+    }
+
     fn part1(input: Vec<String>) -> String {
         input[0]
             .trim_start_matches("WORDS:")
