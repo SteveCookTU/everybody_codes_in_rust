@@ -56,11 +56,12 @@ impl Quest for Quest8 {
             .split(',')
             .map(|s| s.parse::<usize>().unwrap())
             .collect::<Vec<_>>();
+
         let max = (1..=256)
             .combinations(2)
             .map(|c| {
-                let min = c[0].min(c[1]);
-                let max = c[0].max(c[1]);
+                let min = c[0];
+                let max = c[1];
                 nums.windows(2)
                     .filter(|w| {
                         let contains_first = (min + 1..max).contains(&w[0]);
